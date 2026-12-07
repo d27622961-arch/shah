@@ -1,0 +1,6 @@
+{
+  "name": "Manty Queen",
+  "description": "Manty Queen — Luxury Fashion, Couture Abayas, Bridal Wear, Fine Jewellery & Beauty Boutique",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
